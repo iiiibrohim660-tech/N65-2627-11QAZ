@@ -1,10 +1,19 @@
 <!DOCTYPE html>
-<html lang="uz">
+<html lang="kk">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>N65-2027-11Ә | Bizning sinf</title>
+    <title>N65-2027-11Ә | Біздің сынып</title>
     <link rel="stylesheet" href="style.css">
+    <script>
+        /* Дизайнды бет көрінбей тұрып қолданамыз (жыпылықтамау үшін) */
+        try {
+            var t = localStorage.getItem("theme");
+            document.documentElement.setAttribute("data-theme", ["dark", "light", "ocean", "sunset", "forest", "spring", "desert", "aurora"].indexOf(t) > -1 ? t : "dark");
+        } catch (e) {}
+    </script>
+    <link rel="apple-touch-icon" href="N65.png">
+    <meta name="apple-mobile-web-app-title" content="2027-11Ә">
 </head>
 <body>
 
@@ -12,42 +21,90 @@
     <a class="logo" href="#" data-go="home">
         <span class="logo-icon">N65</span>
         <span>
-            <strong>Bizning sinf</strong>
+            <strong>Біздің сынып</strong>
             <small>2027-11Ә</small>
         </span>
     </a>
 
+    <!-- БАПТАУЛАР -->
+    <div class="settings" id="settings">
+        <button class="settings-btn" id="settingsToggle" aria-label="Баптаулар" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+        </button>
+
+        <div class="settings-panel" id="settingsPanel">
+            <h3 class="settings-title">Баптаулар</h3>
+
+            <div class="settings-group">
+                <h4>Тіл</h4>
+                <div class="seg">
+                    <button data-lang="kk">Қазақша</button>
+                    <button data-lang="uzc">Ўзбекча</button>
+                    <button data-lang="uz">O‘zbekcha</button>
+                    <button data-lang="ru">Русский</button>
+                    <button data-lang="en">English</button>
+                </div>
+            </div>
+
+            <div class="settings-group">
+                <h4>Дизайн</h4>
+                <div class="theme-options">
+                    <button data-theme-set="dark"><i style="--a:#0a0e1a;--b:#7c5cff"></i>Қараңғы</button>
+                    <button data-theme-set="ocean"><i style="--a:#06131c;--b:#0ea5e9"></i>Мұхит</button>
+                    <button data-theme-set="forest"><i style="--a:#07130d;--b:#16a34a"></i>Орман</button>
+                    <button data-theme-set="sunset"><i style="--a:#150d12;--b:#ff7a45"></i>Күн батысы</button>
+                    <button data-theme-set="aurora"><i style="--a:#070b1a;--b:#8b5cf6"></i>Аврора</button>
+                    <button data-theme-set="light"><i style="--a:#f4f6fb;--b:#6a4cf0"></i>Жарық</button>
+                    <button data-theme-set="spring"><i style="--a:#f3faf4;--b:#e0568f"></i>Көктем</button>
+                    <button data-theme-set="desert"><i style="--a:#fbf5ea;--b:#c2410c"></i>Шөл</button>
+                </div>
+            </div>
+
+            <div class="settings-group">
+                <h4>Байланыс</h4>
+                <a class="wa-link" href="https://wa.me/77473874831" target="_blank" rel="noopener noreferrer">
+                    <span>💬</span>
+                    <span>
+                        WhatsApp арқылы байланысу
+                        <small>+7 747 387 48 31</small>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </div>
+
     <button class="menu-toggle" id="menuToggle">☰</button>
 
     <nav id="nav">
-        <button class="nav-link active" data-page="home">Bosh sahifa</button>
-        <button class="nav-link" data-page="students">O‘quvchilar</button>
-        <button class="nav-link" data-page="classmates">Sinfdoshlar bilan</button>
-        <button class="nav-link" data-page="teachers">Muallimlar</button>
+        <button class="nav-link active" data-page="home">Басты бет</button>
+        <button class="nav-link" data-page="students">Оқушылар</button>
+        <button class="nav-link" data-page="classmates">Сыныптастармен</button>
+        <button class="nav-link" data-page="teachers">Мұғалімдер</button>
     </nav>
 </header>
 
 <main>
 
-    <!-- BOSH SAHIFA -->
+    <!-- БАСТЫ БЕТ -->
     <section id="home" class="page active">
         <div class="hero">
-            <img class="hero-bg" src="back1.png" alt="">
-
             <div class="hero-content">
-                <span class="eyebrow">BIZNING SINF</span>
+                <span class="eyebrow">БІЗДІҢ СЫНЫП</span>
                 <h1>N65-2027-11Ә</h1>
                 <p>
-                    Birgalikdagi kunlarimiz, do‘stligimiz
-                    va unutilmas xotiralarimiz.
+                    Бірге өткен күндеріміз, достығымыз
+                    және ұмытылмас естеліктеріміз.
                 </p>
             </div>
 
             <div class="hero-decoration">
                 <div class="hero-card">
                     <span>✦</span>
-                    <h2>Bir sinf —</h2>
-                    <h2>ming xotira</h2>
+                    <h2>Бір сынып —</h2>
+                    <h2>мың естелік</h2>
                     <small>2027</small>
                 </div>
             </div>
@@ -55,61 +112,57 @@
 
         <div class="container">
             <div class="section-title">
-                <span class="eyebrow">BIZ HAQIMIZDA</span>
-                <h2>Bu — bizning kichik olamimiz</h2>
+                <span class="eyebrow">БІЗ ТУРАЛЫ</span>
+                <h2>Бұл — біздің шағын әлеміміз</h2>
                 <p>
-                    Har bir o‘quvchi, har bir kun va har bir surat
-                    sinfimiz tarixining bir qismi.
+                    Әр оқушы, әр күн және әр сурет
+                    сынып тарихымыздың бір бөлігі.
                 </p>
             </div>
 
             <div class="feature-grid">
                 <div class="feature-card">
                     <div class="feature-icon">👥</div>
-                    <h3>O‘quvchilar</h3>
+                    <h3>Оқушылар</h3>
                     <p>
-                        Sinfimizdagi o‘quvchilar va
-                        ularning qiziqishlari bilan tanishing.
+                        Сыныптағы оқушылармен және
+                        олардың қызығушылықтарымен танысыңыз.
                     </p>
-                    <button class="text-button" data-go="students">
-                        Ko‘rish →
-                    </button>
+                    <button class="text-button" data-go="students">Көру →</button>
                 </div>
 
                 <div class="feature-card">
                     <div class="feature-icon">📸</div>
-                    <h3>Sinfdoshlar bilan</h3>
+                    <h3>Сыныптастармен</h3>
                     <p>
-                        Birgalikdagi suratlarimiz va
-                        unutilmas xotiralarimiz.
+                        Бірге түскен суреттеріміз және
+                        ұмытылмас естеліктеріміз.
                     </p>
-                    <button class="text-button" data-go="classmates">
-                        Ko‘rish →
-                    </button>
+                    <button class="text-button" data-go="classmates">Көру →</button>
                 </div>
             </div>
         </div>
     </section>
 
 
-    <!-- O‘QUVCHILAR -->
+    <!-- ОҚУШЫЛАР -->
     <section id="students" class="page">
         <div class="page-banner">
-            <span class="eyebrow">BIZNING JAMOA</span>
-            <h1>O‘quvchilar</h1>
+            <span class="eyebrow">БІЗДІҢ ТОП</span>
+            <h1>Оқушылар</h1>
             <p>
-                Har birimizning o‘z qiziqishimiz,
-                orzularimiz va maqsadlarimiz bor.
+                Әрқайсымыздың өз қызығушылығымыз,
+                арманымыз және мақсатымыз бар.
             </p>
         </div>
 
         <div class="container">
             <div class="section-title left">
-                <span class="eyebrow">15 NAFAR O‘QUVCHI</span>
-                <h2>Sinfdoshlarimiz bilan tanishing</h2>
+                <span class="eyebrow">15 ОҚУШЫ</span>
+                <h2>Сыныптастарымызбен танысыңыз</h2>
                 <p>
-                    O‘quvchi suratini yoki ismini bosib,
-                    uning shaxsiy sahifasini oching.
+                    Оқушының суретін немесе атын басып,
+                    жеке бетін ашыңыз.
                 </p>
             </div>
 
@@ -118,52 +171,50 @@
     </section>
 
 
-    <!-- O‘QUVCHI PROFILI -->
+    <!-- ОҚУШЫ ПРОФИЛІ -->
     <section id="profile" class="page">
         <div class="container profile-container">
-            <button class="back-button" data-go="students">
-                ← O‘quvchilarga qaytish
-            </button>
-
+            <button class="back-button" data-go="students">← Оқушыларға қайту</button>
             <div id="profileContent"></div>
         </div>
     </section>
 
 
-    <!-- SINFDOSHLAR BILAN -->
+    <!-- СЫНЫПТАСТАРМЕН -->
     <section id="classmates" class="page">
         <div class="page-banner">
-            <span class="eyebrow">BIZNING XOTIRALAR</span>
-            <h1>Sinfdoshlar bilan</h1>
-            <p>
-                Birgalikda tushgan suratlarimiz.
-            </p>
+            <span class="eyebrow">БІЗДІҢ ЕСТЕЛІКТЕР</span>
+            <h1>Сыныптастармен</h1>
+            <p>Бірге түскен видео және суреттеріміз.</p>
         </div>
 
         <div class="container">
-            <div class="section-title left">
-                <h2>Birgalikdagi suratlar</h2>
+            <div class="tabs">
+                <button class="tab-btn" data-tab="videoTab">🎬 Видеолар</button>
+                <button class="tab-btn active" data-tab="photoTab">📸 Суреттер</button>
             </div>
 
-            <div id="classmatesGallery" class="memory-grid"></div>
+            <div id="videoTab" class="tab-panel">
+                <div id="videoList" class="video-grid"></div>
+            </div>
+
+            <div id="photoTab" class="tab-panel active">
+                <div id="classmatesGallery" class="memory-grid"></div>
+            </div>
         </div>
     </section>
 
 
-    <!-- SINFDOSHLAR ALBOMI (sinf1a.png, sinf1b.png ...) -->
+    <!-- СЫНЫПТАСТАР АЛЬБОМЫ -->
     <section id="classmatesAlbum" class="page">
         <div class="page-banner">
-            <span class="eyebrow">BIZNING XOTIRALAR</span>
-            <h1>Sinfdoshlar bilan</h1>
-            <p>
-                Birgalikda tushgan suratlarimiz.
-            </p>
+            <span class="eyebrow">БІЗДІҢ ЕСТЕЛІКТЕР</span>
+            <h1>Сыныптастармен</h1>
+            <p>Бірге түскен суреттеріміз.</p>
         </div>
 
         <div class="container">
-            <button class="back-button" data-go="classmates">
-                ← Sinfdoshlarga qaytish
-            </button>
+            <button class="back-button" data-go="classmates">← Сыныптастарға қайту</button>
 
             <div class="section-title left">
                 <h2 id="albumTitle"></h2>
@@ -174,14 +225,34 @@
     </section>
 
 
-    <!-- MUALLIMLAR -->
+    <!-- ВИДЕО БӨЛІМІ -->
+    <section id="videoAlbum" class="page">
+        <div class="page-banner">
+            <span class="eyebrow">БІЗДІҢ ЕСТЕЛІКТЕР</span>
+            <h1>Видеолар</h1>
+            <p>Бірге түскен видеоларымыз.</p>
+        </div>
+
+        <div class="container">
+            <button class="back-button" data-go="classmates">← Сыныптастарға қайту</button>
+
+            <div class="section-title left">
+                <h2 id="videoAlbumTitle"></h2>
+            </div>
+
+            <div id="videoAlbumGrid" class="video-grid"></div>
+        </div>
+    </section>
+
+
+    <!-- МҰҒАЛІМДЕР -->
     <section id="teachers" class="page">
         <div class="page-banner">
-            <span class="eyebrow">BIZNING USTOZLARIMIZ</span>
-            <h1>Muallimlar</h1>
+            <span class="eyebrow">БІЗДІҢ ҰСТАЗДАРЫМЫЗ</span>
+            <h1>Мұғалімдер</h1>
             <p>
-                Bizga bilim va tarbiya berayotgan
-                aziz ustozlarimiz.
+                Бізге білім мен тәрбие беріп жүрген
+                қымбатты ұстаздарымыз.
             </p>
         </div>
 
@@ -196,20 +267,85 @@
 <footer class="footer">
     <div>
         <h3>N65-2027-11Ә</h3>
-        <p>Bir sinf — ming xotira.</p>
+        <p>Бір сынып — мың естелік.</p>
     </div>
+
+    <button class="dl-open" id="dlOpen" aria-label="Қосымшаны жүктеу" title="Қосымшаны жүктеу">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v12"></path>
+            <path d="M7 11l5 5 5-5"></path>
+            <path d="M5 20h14"></path>
+        </svg>
+    </button>
+
     <h2 id="from">From : _min_010_</h2>
-    <span>© <span id="year"></span> Bizning sinf</span>
+
+    <a class="wa-footer" href="https://wa.me/77473874831" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+
+    <span>© <span id="year"></span> Біздің сынып</span>
 </footer>
 
 
-<!-- SURATNI KATTALASHTIRISH -->
+<!-- ҚОСЫМШАНЫ ЖҮКТЕУ -->
+<div class="dl-modal" id="dlModal" role="dialog" aria-modal="true" aria-labelledby="dlTitle">
+    <div class="dl-box">
+        <button class="dl-close" id="dlClose" aria-label="Жабу">×</button>
+        <h3 id="dlTitle">Қосымшаны жүктеу</h3>
+
+        <!-- 1-қадам: құрылғыны таңдау -->
+        <div id="dlStep1">
+            <p>Құрылғыңызды таңдаңыз:</p>
+            <div class="dl-os">
+                <button type="button" data-os="ios"><span class="dl-emoji">🍎</span><span>iOS</span></button>
+                <button type="button" data-os="android"><span class="dl-emoji">🤖</span><span>Android</span></button>
+            </div>
+        </div>
+
+        <!-- 2-қадам: код енгізу -->
+        <div id="dlStep2" hidden>
+            <p data-for="ios" hidden>iOS үшін жүктеу</p>
+            <p data-for="android" hidden>Android үшін жүктеу</p>
+            <label for="dlCode">Кодты енгізіңіз:</label>
+            <input id="dlCode" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="••••••••">
+            <p class="dl-error" id="dlError" hidden>Код дұрыс емес. Қайта тексеріңіз.</p>
+            <p class="dl-ok" id="dlOk" hidden>Жүктеу басталды ✓</p>
+            <div class="dl-actions">
+                <button type="button" class="dl-back" id="dlBack">← Артқа</button>
+                <button type="button" class="dl-go" id="dlGo">Жүктеп алу</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!-- СУРЕТТІ ҮЛКЕЙТУ -->
 <div class="lightbox" id="lightbox">
     <button id="lightboxClose" class="lightbox-close">×</button>
-    <img id="lightboxImage" src="" alt="Katta surat">
+    <img id="lightboxImage" src="" alt="Үлкен сурет">
     <p id="lightboxCaption"></p>
 </div>
 
 <script src="script.js"></script>
+<dialog id="iosHelp">
+<div data-ios="kk" hidden><h3>iPhone’ға орнату</h3><ol><li>Сайтты <b>Safari</b> браузерінде ашыңыз.</li><li>«Бөлісу» (⬆️ шаршыдан шыққан көрсеткі) түймесін басыңыз.</li><li>«Басты экранға қосу» (Add to Home Screen) тармағын таңдаңыз.</li><li>«Қосу» түймесін басыңыз.</li></ol><p>Белгіше басты экранда пайда болады. Интернет қажет.</p><form method="dialog"><button>Жабу</button></form></div>
+<div data-ios="uz" hidden><h3>iPhone’ga o‘rnatish</h3><ol><li>Saytni <b>Safari</b> brauzerida oching.</li><li>«Ulashish» (⬆️ kvadratdan chiqqan strelka) tugmasini bosing.</li><li>«Bosh ekranga qo‘shish» (Add to Home Screen) bandini tanlang.</li><li>«Qo‘shish» tugmasini bosing.</li></ol><p>Belgi bosh ekranda paydo bo‘ladi. Internet kerak.</p><form method="dialog"><button>Yopish</button></form></div>
+<div data-ios="ru" hidden><h3>Установка на iPhone</h3><ol><li>Откройте сайт в браузере <b>Safari</b>.</li><li>Нажмите «Поделиться» (⬆️ стрелка из квадрата).</li><li>Выберите «На экран “Домой”».</li><li>Нажмите «Добавить».</li></ol><p>Значок появится на главном экране. Нужен интернет.</p><form method="dialog"><button>Закрыть</button></form></div>
+<div data-ios="en" hidden><h3>Install on iPhone</h3><ol><li>Open the site in <b>Safari</b>.</li><li>Tap Share (⬆️ the arrow out of a square).</li><li>Choose “Add to Home Screen”.</li><li>Tap “Add”.</li></ol><p>The icon appears on your Home Screen. Internet is required.</p><form method="dialog"><button>Close</button></form></div>
+</dialog>
+<style>
+#iosHelp{width:min(380px,92vw);padding:22px;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--text);line-height:1.6}
+#iosHelp::backdrop{background:rgba(5,7,15,.75)}
+#iosHelp li{margin-bottom:8px}
+#iosHelp button{width:100%;padding:12px;border:0;border-radius:12px;background:var(--gradient);color:#fff;font-weight:700}
+</style>
+<script>
+/* iOS батырмасы: код сұрамай, нұсқаулықты көрсетеді */
+document.querySelector('[data-os="ios"]').addEventListener("click", function (event) {
+    event.stopPropagation();
+    var lang = document.documentElement.lang;
+    document.querySelectorAll("[data-ios]").forEach(function (el) { el.hidden = el.dataset.ios !== lang; });
+    document.getElementById("iosHelp").showModal();
+});
+</script>
 </body>
 </html>
